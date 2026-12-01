@@ -1,6 +1,13 @@
 # Motif-Cluster
 ### (Motif Driven Prioritization of Transcription Factor Binding Clusters)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![DOI:10.1371/journal.pcbi.1014639](https://zenodo.org/badge/DOI/10.1371/journal.pcbi.1014639.svg)](https://doi.org/10.1371/journal.pcbi.1014639)
 
+See the Motif-Cluster [paper](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014639) here.
+
+---
+
+ 
 ## About
 **Motif-Cluster** is an open-source tool for identifying and prioritizing significant transcription factor regulatory regions based on local motif clusters, without requiring experimental data. Its algorithm filters noise from weak binding sites by balancing region size and binding instances, enabling effective clustering of local binding sites and identification of crucial regulatory areas. Motif-Cluster provides an intuitive interface for analyzing densely packed binding sites and visualizing prioritized regulatory regions, offering researchers a more efficient and comprehensive solution for genome-wide TFBS analysis.
 
@@ -1044,3 +1051,7 @@ cluster_size cluster_count
 3 11
 4 5
 ...
+```
+## Citation
+If you use Motif-Cluster in your research, please cite: (APA style)
+> Zhou, M., & Yao, Q. (2026). Motif-Cluster: Motif driven prioritization of transcription factor binding clusters. PLOS Computational Biology, 22(8), e1014639. https://doi.org/10.1371/journal.pcbi.1014639
